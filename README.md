@@ -105,7 +105,7 @@ These views simplify data retrieval and support reporting requirements.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Banking-Management-System-MySQL.git
+  git clone https://github.com/MK7155/B103-Databases-Big-Data-Banking-Management-System-MySQL.gitgit clone https://github.com/MK7155/B103-Databases-Big-Data-Banking-Management-System-MySQL.git
    ```
 
 2. Navigate to the project directory.
